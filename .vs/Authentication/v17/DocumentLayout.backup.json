@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\migrations\\20251105180113_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\migrations\\20251105180113_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|c:\\users\\shazil\\source\\repos\\authentication\\authentication\\authentication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{80C122E1-0255-4943-8700-B965FF47708D}|Authentication\\Authentication.csproj|solutionrelative:authentication\\authentication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Authentication\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Views\\Account\\Login.cshtml*",
+              "RelativeToolTip": "Authentication\\Views\\Account\\Login.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T17:49:37.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Authentication\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Authentication\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAD0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T17:49:20.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Authentication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Authentication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T17:51:38.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\appsettings.json",
+              "RelativeDocumentMoniker": "Authentication\\appsettings.json",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\appsettings.json",
+              "RelativeToolTip": "Authentication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T16:38:12.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Program.cs",
+              "RelativeDocumentMoniker": "Authentication\\Program.cs",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Program.cs",
+              "RelativeToolTip": "Authentication\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:58:12.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Authentication\\Models\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "Authentication\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:50:58.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Authentication\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Authentication\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:51:21.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Authentication\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Authentication\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:57:09.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Authentication\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Authentication\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:47:38.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Authentication\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Authentication\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:54:36.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Authentication\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Authentication\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:46:30.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251105180113_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Migrations\\20251105180113_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Authentication\\Migrations\\20251105180113_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Migrations\\20251105180113_InitialCreate.cs",
+              "RelativeToolTip": "Authentication\\Migrations\\20251105180113_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T18:01:14.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Authentication",
+              "DocumentMoniker": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Authentication.csproj",
+              "RelativeDocumentMoniker": "Authentication\\Authentication.csproj",
+              "ToolTip": "C:\\Users\\SHAZIL\\source\\repos\\Authentication\\Authentication\\Authentication.csproj",
+              "RelativeToolTip": "Authentication\\Authentication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T17:46:50.712Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
